@@ -1,4 +1,4 @@
-# 🎬 Nome do projeto: comenda filmes
+# 🎬 Nome do projeto: recomenda filmes
 
 ## O problema: ficar mais tempo procurando filmes pra assistir do que assistindo
 
